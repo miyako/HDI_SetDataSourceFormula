@@ -116,7 +116,7 @@
 					"type": "input",
 					"top": 80,
 					"left": 40,
-					"width": 583,
+					"width": 603,
 					"height": 470,
 					"sizingY": "grow",
 					"dataSource": "Infos[1].Description",
@@ -137,7 +137,7 @@
 				"Button4": {
 					"type": "button",
 					"text": "Set \"Form.attribute1\"",
-					"top": 152,
+					"top": 168,
 					"left": 753,
 					"width": 167,
 					"height": 20,
@@ -150,7 +150,7 @@
 				"InputTest": {
 					"type": "input",
 					"left": 753,
-					"top": 335,
+					"top": 351,
 					"width": 167,
 					"height": 17,
 					"enterable": false,
@@ -159,7 +159,7 @@
 				"Button5": {
 					"type": "button",
 					"text": "Set \"Form.attribute2\"",
-					"top": 210,
+					"top": 226,
 					"left": 753,
 					"width": 167,
 					"height": 20,
@@ -185,7 +185,7 @@
 				"Text3": {
 					"type": "text",
 					"text": "Text input:",
-					"top": 310,
+					"top": 326,
 					"left": 753,
 					"width": 167,
 					"height": 16,
@@ -204,7 +204,7 @@
 				"Text5": {
 					"type": "text",
 					"text": "2 - View the result",
-					"top": 274,
+					"top": 290,
 					"left": 752,
 					"width": 168,
 					"height": 16,
@@ -224,7 +224,7 @@
 				"Text7": {
 					"type": "text",
 					"text": "or",
-					"top": 185,
+					"top": 201,
 					"left": 752,
 					"width": 167,
 					"height": 16,
@@ -451,5 +451,5 @@
 			"View 1": {}
 		}
 	},
-	"geometryStamp": 459
+	"geometryStamp": 465
 }

@@ -28,10 +28,10 @@ Case of
 		
 		$options:=New object:C1471
 		
-		$options.title:="Use the new commands: OBJECT SET DATA SOURCE FORMULA"+$cr+"and OBJECT Get data source formula"
+		$options.title:="新しいコマンド OBJECT SET DATA SOURCE FORMULA と"+$cr+"OBJECT Get data source formula を使うの？"
 		
 		$options.blog:="blog.4d.com"
-		$options.info:="Dynamic form"  //ex : "4D View Pro feature"
+		$options.info:="ダイナミックフォーム"  //ex : "4D View Pro feature"
 		
 		$options.minimumVersion:="20A0"  // 1660 means 16R6   1601 means 16.1 (do not use !)
 		

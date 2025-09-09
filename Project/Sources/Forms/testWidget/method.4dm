@@ -7,7 +7,7 @@ Case of
 		
 		Form:C1466.list:=New object:C1471
 		Form:C1466.list.values:=New collection:C1472("apples"; "nuts"; "pears"; "oranges"; "carrots")
-		Form:C1466.list.index:=-1  //currentValue is a placeholder
+		Form:C1466.list.index:=-1  // currentValue is a placeholder
 		Form:C1466.list.currentValue:="Select a fruit"
 		
 		Form:C1466.document:=WP New:C1317("blabla")

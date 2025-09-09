@@ -4,8 +4,8 @@ End if
 
 var $formula : 4D:C1709.Function
 
-// Get the data source formula associated to "InputTest" form object 
+// "InputTest" フォームオブジェクトに関連づいているデータソースフォーミュラを取得します 
 $formula:=OBJECT Get data source formula:C1852(*; "InputTest")
 
-// Display the string of the formula
+// フォーミュラの文字列を表示します
 ALERT:C41($formula.source)

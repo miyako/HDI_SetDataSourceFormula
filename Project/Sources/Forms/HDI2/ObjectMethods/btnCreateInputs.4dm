@@ -21,20 +21,19 @@ For each ($item; Form:C1466.attributes)
 	
 	$index+=1
 	
-	// Create label
+	// ラベルを作成します
 	OBJECT DUPLICATE:C1111(*; "Label"; "Label_"+String:C10($index))
 	OBJECT SET VISIBLE:C603(*; "Label_"+String:C10($index); True:C214)
 	OBJECT SET COORDINATES:C1248(*; "Label_"+String:C10($index); $l_x1; $l_y1; $l_x2; $l_y2)
 	OBJECT SET TITLE:C194(*; "Label_"+String:C10($index); $item)
 	
-	// Create input
+	// 入力オブジェクトを作成します
 	OBJECT DUPLICATE:C1111(*; "Input"; "Input_"+String:C10($index))
 	OBJECT SET VISIBLE:C603(*; "Input_"+String:C10($index); True:C214)
 	OBJECT SET COORDINATES:C1248(*; "Input_"+String:C10($index); $i_x1; $i_y1; $i_x2; $i_y2)
 	OBJECT SET PLACEHOLDER:C1295(*; "Input_"+String:C10($index); $item)
 	
-	// Set the datasource formula to the input
-	//$formula:=Formula from string("Form.currentItem[\""+$item+"\"]")
+	// 入力オブジェクトにデータソースフォーミュラを設定します
 	$formula:=Formula from string:C1601("Form.currentItem."+$item)
 	OBJECT SET DATA SOURCE FORMULA:C1851(*; "Input_"+String:C10($index); $formula)
 End for each 
